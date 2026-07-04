@@ -67,7 +67,7 @@ def numpy_stats(df):
         nparr = df[col].dropna().values
         print(f"----------{col}----------")
         np_mean = np.mean(nparr)
-        np_std = np.std(nparr)
+        np_std = np.std(nparr,ddof=1)
         np_median = np.median(nparr)
         np_minimum = np.min(nparr)
         np_maximum = np.max(nparr)
